@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About: Kashmir Cold Tracker</title>
+<meta name="description" content="Where the temperatures come from, and why they can differ from the news.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kashmir Cold Tracker">
+<meta property="og:title" content="About: Kashmir Cold Tracker">
+<meta property="og:description" content="Where the temperatures come from, and why they can differ from the news.">
+<meta property="og:image" content="__SITE_URL__/img/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b4f8a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script>try{if(JSON.parse(localStorage.getItem("theme"))==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<header class="top"><a href="./">Kashmir Cold Tracker</a></header>
+<main class="article">
+  <h1>About this website</h1>
+  <div class="card article">
+    <h2>What it does</h2>
+    <p>It shows how cold it gets at night in each area of Kashmir, and what to do to stay safe. It is free. There are no ads and no login.</p>
+  </div>
+  <div class="card article">
+    <h2>These are estimates</h2>
+    <p>The temperatures come from computer weather models. They are not readings from a thermometer at a weather station.</p>
+    <p>They can differ from the numbers in the news by a few degrees, and sometimes by more. We compared them with the readings at Srinagar airport for November and December 2026. On about half of the nights, the estimate was within 3 degrees of the reading.</p>
+    <p>Low ground, tall buildings, trees and snow on the ground can also make your own place colder or warmer.</p>
+    <p>If a number is missing, we show “No data”. We never guess.</p>
+  </div>
+  <div class="card article">
+    <h2>What “a night” means</h2>
+    <p>The night of a date runs from 6 PM on the day before to 9 AM on that date. Its low is the coldest hour in that time.</p>
+    <p>“So far” means since 1 November.</p>
+  </div>
+  <div class="card article">
+    <h2>Snow, roads and air</h2>
+    <p>The snow line says how likely snow is. It cannot promise snow, and it does not say how much.</p>
+    <p>The best time to go out is worked out from the temperature of the air. We cannot see the road. Always look out for ice.</p>
+    <p>Air quality is one value for a whole district, because the estimates cover squares of about 45 km.</p>
+  </div>
+  <div class="card article">
+    <h2>Your location</h2>
+    <p>We ask for your location only when you tap “Use my location”. It is rounded to about 100 metres and sent only to Open-Meteo, to get the weather for that spot. We do not save it.</p>
+    <p>Your browser remembers the last area you looked at, so you see it first next time. That stays on your phone.</p>
+  </div>
+  <div class="card article">
+    <h2>Thanks to</h2>
+    <ul>
+      <li>Weather: <a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a>, under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 licence</a>. We work out nightly lows from its hourly values.</li>
+      <li>Air quality: <a href="https://atmosphere.copernicus.eu/">CAMS (Copernicus Atmosphere Monitoring Service)</a>, through Open-Meteo.</li>
+      <li>Some area locations: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</li>
+      <li>Charts: <a href="https://echarts.apache.org/">Apache ECharts</a>.</li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <nav aria-label="Other pages">
+    <a class="button" href="./">Home</a>
+    <a class="button" href="district.html">All areas</a>
+    <button type="button" class="button" id="theme">Use dark colours</button>
+  </nav>
+  <p><a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a></p>
+  <p>Air quality from <a href="https://atmosphere.copernicus.eu/">CAMS (Copernicus Atmosphere Monitoring Service)</a></p>
+</footer>
+<noscript><p style="padding:1rem">Please turn on JavaScript to see the temperatures.</p></noscript>
+<script type="module">import { startPage } from "./js/page.js"; startPage();</script>
+</body>
+</html>

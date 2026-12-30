@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kashmir Cold Tracker: how cold will it be tonight?</title>
+<meta name="description" content="See how cold it gets tonight in your area of Kashmir, when to go out, and how to stay safe.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kashmir Cold Tracker">
+<meta property="og:title" content="Kashmir Cold Tracker: how cold will it be tonight?">
+<meta property="og:description" content="See how cold it gets tonight in your area of Kashmir, when to go out, and how to stay safe.">
+<meta property="og:image" content="__SITE_URL__/img/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b4f8a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script>try{if(JSON.parse(localStorage.getItem("theme"))==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="modulepreload" href="js/app.js">
+<link rel="modulepreload" href="js/logic.js">
+<link rel="modulepreload" href="js/config.js">
+<link rel="modulepreload" href="js/page.js">
+</head>
+<body>
+<header class="top"><a href="./">Kashmir Cold Tracker</a></header>
+<main>
+  <section class="choose" id="choose" aria-label="Choose a place">
+    <p class="hint" id="hint" hidden>Tap the button to see how cold it will be near you.</p>
+    <div class="row" id="buttons">
+      <button type="button" class="button main large" id="locate">Use my location</button>
+      <button type="button" class="button" id="change" aria-expanded="false" hidden>Change place</button>
+    </div>
+    <div id="picker" class="choose" hidden>
+      <p class="soft">Your location is sent only to Open-Meteo to get the weather.</p>
+      <label class="field">Or choose a district <select id="district"></select></label>
+      <label class="field">Area <select id="area"></select></label>
+    </div>
+  </section>
+  <div id="notices" class="choose" aria-live="polite"></div>
+  <div id="view" class="choose"><p class="card">Loading the weather…</p></div>
+</main>
+<footer>
+  <nav aria-label="Other pages">
+    <a class="button" href="district.html">All areas</a>
+    <a class="button" href="about.html">About</a>
+    <button type="button" class="button" id="theme">Use dark colours</button>
+  </nav>
+  <p><a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a></p>
+  <p>Air quality from <a href="https://atmosphere.copernicus.eu/">CAMS (Copernicus Atmosphere Monitoring Service)</a></p>
+</footer>
+<noscript><p style="padding:1rem">Please turn on JavaScript to see the temperatures.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
