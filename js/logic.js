@@ -173,7 +173,7 @@ export function bestTimeText(best) {
 
 // ---------- Air ----------
 
-/** air: {start, aqi: 48 hourly values}. Returns {key, day}, key null when there is no data. */
+/** air: {start, aqi: 48 hourly values}. Returns {key, day, worst}, key null when there is no data. */
 export function airLevel(air, now) {
   const evening = now.hour >= LIMITS.eveningHour;
   const day = evening ? "tomorrow" : "today";
@@ -185,7 +185,17 @@ export function airLevel(air, now) {
   for (let i = from; i <= to; i++) values.push(air.aqi[i]);
   if (values.some((v) => v === null || v === undefined)) return { key: null, day };
   const worst = Math.max(...values), { okay, notGood, bad } = LIMITS.air;
-  return { key: worst <= okay ? "okay" : worst <= notGood ? "notGood" : worst <= bad ? "bad" : "veryBad", day };
+  return { key: worst <= okay ? "okay" : worst <= notGood ? "notGood" : worst <= bad ? "bad" : "veryBad", day, worst };
+}
+
+/** The air number for this hour: {value, key, word, place}, place 0-100 along a five-colour scale. null without data. */
+export function aqiNow(air, now) {
+  const value = air?.aqi[hourIndex(air.start, now.date, now.hour)];
+  if (value === null || value === undefined) return null;
+  const { aqiBands } = LIMITS, i = aqiBands.findIndex((b) => value <= b.upTo);
+  const from = i ? aqiBands[i - 1].upTo : 0, to = Math.min(aqiBands[i].upTo, 300);
+  const place = (i + Math.min(1, (value - from) / (to - from))) * (100 / aqiBands.length);
+  return { value: Math.round(value), key: aqiBands[i].key, word: aqiBands[i].word, place };
 }
 
 export const airText = (level) =>
@@ -295,6 +305,14 @@ export const rankText = (stats) =>
 export function sameDateLastYear(date) {
   const other = `${date.slice(0, 4) - 1}${date.slice(4)}`;
   return addDays(other, 0) === other ? other : null; // 29 February has no partner
+}
+
+/** "13 degrees colder than last year", from the whole numbers people see on the page. */
+export function comparedWithLastYear(low, before) {
+  if (low === null || before === null) return null;
+  const gap = wholeDegrees(low) - wholeDegrees(before), size = Math.abs(gap);
+  if (!gap) return "The same as last year";
+  return `${size} ${size === 1 ? "degree" : "degrees"} ${gap < 0 ? "colder" : "warmer"} than last year`;
 }
 
 export function lowLastYear(lastWinter, date) {

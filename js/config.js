@@ -22,6 +22,14 @@ export const LIMITS = {
 
   air: { okay: 100, notGood: 150, bad: 200 },
   airTomorrow: { from: 6, to: 18 },
+  // The coloured air number under "See more". The limits match the air lines above.
+  aqiBands: [
+    { upTo: 50, key: "good", word: "Good" },
+    { upTo: 100, key: "fair", word: "Okay" },
+    { upTo: 150, key: "poor", word: "Not good" },
+    { upTo: 200, key: "bad", word: "Bad" },
+    { upTo: Infinity, key: "worst", word: "Very bad" },
+  ],
 
   staleHours: 36,
   liveCacheMinutes: 30,

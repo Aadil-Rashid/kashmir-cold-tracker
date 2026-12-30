@@ -112,10 +112,28 @@ test("air: hours left today before 18:00, tomorrow's daytime after", () => {
   const air = { start: `${D}T00:00`, aqi: Array(48).fill(50) };
   air.aqi[8] = 300;       // already past at noon
   air.aqi[24 + 3] = 300;  // tomorrow 03:00, before the daytime
-  assert.deepEqual(L.airLevel(air, at(D, 12)), { key: "okay", day: "today" });
-  assert.deepEqual(L.airLevel(air, at(D, 18)), { key: "okay", day: "tomorrow" });
+  assert.deepEqual(L.airLevel(air, at(D, 12)), { key: "okay", day: "today", worst: 50 });
+  assert.deepEqual(L.airLevel(air, at(D, 18)), { key: "okay", day: "tomorrow", worst: 50 });
   air.aqi[24 + 18] = 160;
   assert.equal(L.airLevel(air, at(D, 18)).key, "bad");
+});
+
+test("air number: this hour's value, its colour and its place on the scale", () => {
+  const air = { start: `${D}T00:00`, aqi: Array.from({ length: 48 }, (_, i) => i * 10) };
+  assert.equal(L.aqiNow(air, at(D, 9)).value, 90);
+  const keys = [50, 51, 100, 101, 150, 151, 200, 201].map((v) => L.aqiNow({ start: `${D}T00:00`, aqi: Array(48).fill(v) }, at(D)).key);
+  assert.deepEqual(keys, ["good", "fair", "fair", "poor", "poor", "bad", "bad", "worst"]);
+  assert.equal(L.aqiNow({ start: `${D}T00:00`, aqi: Array(48).fill(75) }, at(D)).place, 30);
+  assert.equal(L.aqiNow({ start: `${D}T00:00`, aqi: Array(48).fill(480) }, at(D)).place, 100);
+  assert.equal(L.aqiNow(air, at("2027-01-05")), null);
+  assert.equal(L.aqiNow(undefined, at(D)), null);
+});
+
+test("compared with last year", () => {
+  assert.equal(L.comparedWithLastYear(-11.9, 0.6), "13 degrees colder than last year");
+  assert.equal(L.comparedWithLastYear(-1, -2), "1 degree warmer than last year");
+  assert.equal(L.comparedWithLastYear(-2.1, -1.9), "The same as last year");
+  assert.equal(L.comparedWithLastYear(-2, null), null);
 });
 
 test("warnings by expected low", () => {

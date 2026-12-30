@@ -116,31 +116,56 @@ function shareButton(place, data, nights, lastYear) {
 
 // ---------- See more ----------
 
-function lastNightLine(nights, now) {
-  if (nights.last !== null) return line("moon", "Last night: ", h("strong", {}, `${L.degrees(nights.last)}, ${L.coldWord(nights.last).word}`));
-  if (nights.recorded.low === null || nights.recorded.date >= now.date) return line("moon", `Last night: ${TEXT.noData}`);
-  return line("moon", `Last night: ${TEXT.noData} yet. Night of ${L.longDate(nights.recorded.date)}: `, h("strong", {}, L.degrees(nights.recorded.low)));
+/** A small card with one big number. */
+const tile = (iconName, title, ...content) => h("div", { class: "tile" }, h("h3", {}, icon(iconName), title), content);
+const missing = (temp) => temp === null || temp === undefined;
+const number = (temp) => h("p", { class: missing(temp) ? "strong" : "number" }, L.degrees(temp));
+const chip = (temp) => {
+  const word = L.coldWord(temp);
+  return word && h("p", {}, h("span", { class: `word ${word.key}` }, icon(word.icon), word.word));
+};
+
+function airTile(place, air, now) {
+  const aqi = L.aqiNow(air, now), next = L.airLevel(air, now);
+  if (!aqi) return h("div", { class: "tile full" }, h("h3", {}, icon("air"), "Air quality"), h("p", {}, TEXT.noData));
+  return h("div", { class: "tile full" },
+    h("h3", {}, icon("air"), "Air quality now"),
+    h("p", { class: "aqi" }, h("span", { class: `aqi-number ${aqi.key}` }, "AQI ", h("b", {}, String(aqi.value))), h("strong", {}, aqi.word)),
+    h("div", { class: "scale", "aria-hidden": "true" },
+      h("i", { class: "good" }), h("i", { class: "fair" }), h("i", { class: "poor" }), h("i", { class: "bad" }), h("i", { class: "worst" }),
+      h("span", { class: "marker", style: `left:${aqi.place.toFixed(1)}%` })),
+    h("p", { class: "ends", "aria-hidden": "true" }, h("span", {}, "Clean"), h("span", {}, "Very bad")),
+    next.key && h("p", {}, `Highest ${next.day}: `, h("strong", {}, String(Math.round(next.worst))), "."),
+    h("p", { class: "soft" }, `AQI is the air quality number. A lower number means cleaner air. It is for all of ${place.area.district} district.`));
 }
 
 function facts(place, data, now, nights, stats, lastYear) {
   const sun = data.sun.find((s) => s.date === now.date);
   const time = (t) => L.clock(+t.slice(0, 2), +t.slice(3));
   const current = L.tempNow(data.hourly, now) === null ? null : data.current ?? L.tempNow(data.hourly, now);
-  const air = L.airLevel(data.air, now);
   const at = place.live ? ` in ${place.area.name}` : "";
   const night = nights.recorded;
-  return h("section", { class: "card facts" },
-    sun ? line("sunup", `Sun up ${time(sun.up)}, `, icon("sundown"), ` sun down ${time(sun.down)}`)
-      : line("sun", `Sun up and sun down: ${TEXT.noData}`),
-    lastNightLine(nights, now),
-    line("warm", "Now: ", h("strong", {}, current === null ? TEXT.noData : `${L.degrees(current)}, ${L.coldWord(current).word}`)),
-    line("clock", L.freezingText(L.freezingHours(data.hourly, now), now)),
-    stats?.rank ? line("medal", h("strong", {}, L.rankText(stats)), `${at}, out of ${stats.count} nights since 1 November.`,
-      stats.newLow && [" ", h("span", { class: "badge" }, icon("flake"), "New season low")]) : null,
-    stats ? line("flake", `Coldest night this winter${at}: `, h("strong", {}, L.degrees(stats.coldest.low)), ` on ${L.longDate(stats.coldest.date)}.`) : null,
-    line("dates", nights.last !== null ? "Last night " : `Night of ${L.longDate(night.date)} `, h("strong", {}, L.degrees(night.low)),
-      ", same date last year ", h("strong", {}, L.degrees(lastYear)), "."),
-    air.key === null || air.key === "okay" ? line("air", L.airText(air)) : null);
+  const nightName = nights.last !== null ? "Last night" : `Night of ${L.longDate(night.date)}`;
+  const gap = L.comparedWithLastYear(night.low, lastYear);
+  return h("section", { class: "tiles", "aria-label": "More about the cold" },
+    h("div", { class: "tile full pair" },
+      h("div", {}, h("h3", {}, icon("sunup"), "Sun up"), h("p", { class: "number small" }, sun ? time(sun.up) : TEXT.noData)),
+      h("div", {}, h("h3", {}, icon("sundown"), "Sun down"), h("p", { class: "number small" }, sun ? time(sun.down) : TEXT.noData))),
+    tile("moon", nightName, number(night.low), chip(night.low)),
+    tile("warm", "Now", number(current), chip(current)),
+    h("div", { class: "tile full" }, h("h3", {}, icon("clock"), "Freezing hours"), h("p", { class: "strong" }, L.freezingText(L.freezingHours(data.hourly, now), now))),
+    stats && h("div", { class: "tile full" },
+      h("h3", {}, icon("medal"), `This winter${at}`),
+      stats.rank && h("p", { class: "strong" }, `${nightName}: ${L.rankText(stats).toLowerCase()}`),
+      stats.newLow && h("p", {}, h("span", { class: "badge" }, icon("flake"), "New season low")),
+      h("p", {}, "Coldest: ", h("strong", {}, L.degrees(stats.coldest.low)), ` on ${L.longDate(stats.coldest.date)}, out of ${stats.count} nights since 1 November.`)),
+    h("div", { class: "tile full" },
+      h("h3", {}, icon("dates"), `Night of ${L.longDate(night.date)}`),
+      h("div", { class: "pair" },
+        h("div", {}, h("p", {}, "This year"), number(night.low)),
+        h("div", {}, h("p", {}, "Last year"), number(lastYear))),
+      gap && h("p", { class: "strong" }, gap)),
+    airTile(place, data.air, now));
 }
 
 function chillaiCard(place, season, now) {
@@ -160,15 +185,18 @@ function chillaiCard(place, season, now) {
 
 function weekCard(week, now) {
   const days = week.filter((d) => d.date > now.date).slice(0, 7);
+  const short = (temp) => L.degrees(temp).replace(/\s*°C/, "°");
   if (!days.length) return null;
   return h("section", { class: "card" }, h("h2", {}, "The next 7 days"),
     h("ul", { class: "week" }, days.map((d) => {
       const sky = L.dayIcon(d.code);
       return h("li", {},
-        h("span", { class: "day" }, L.weekday(d.date).slice(0, 3), " ", L.shortDate(d.date)),
-        h("span", { class: "sky" }, sky ? [icon(sky), TITLES[sky]] : TEXT.noData),
-        h("span", { class: "temps" }, "Night ", h("strong", {}, L.degrees(d.low)), ", day ", h("strong", {}, L.degrees(d.high))),
-        d.low !== null && d.low < LIMITS.forecastBadgeBelow && h("span", { class: "badge" }, icon("alert"), "Very cold night"));
+        h("div", { class: "day" },
+          h("p", {}, h("strong", {}, L.weekday(d.date))),
+          h("p", { class: "sky" }, sky ? [icon(sky), TITLES[sky]] : TEXT.noData)),
+        h("p", { class: "temp" }, h("span", {}, h("i", { class: "dot high" }), "Day"), h("b", { class: missing(d.high) ? "none" : "" }, short(d.high))),
+        h("p", { class: "temp" }, h("span", {}, h("i", { class: "dot low" }), "Night"), h("b", { class: missing(d.low) ? "none" : "" }, short(d.low))),
+        d.low !== null && d.low < LIMITS.forecastBadgeBelow && h("p", { class: "flag" }, h("span", { class: "badge" }, icon("alert"), "Very cold night")));
     })),
     h("p", { class: "explain" }, "The night is the one that ends that morning."));
 }

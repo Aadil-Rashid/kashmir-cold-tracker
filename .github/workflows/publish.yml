@@ -29,7 +29,7 @@ jobs:
       - name: Test
         run: |
           python3 -m unittest discover -s tests
-          node --test tests/
+          node --test tests/logic.test.mjs
 
       # If this fails the job stops here with a red cross. The old data stays in the repo and on the site.
       - name: Update the weather

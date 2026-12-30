@@ -1,7 +1,6 @@
 # Kashmir Cold Tracker
 
-A phone-first website that shows how cold it gets at night in each area of Kashmir, and what to do to stay safe.
-Plain HTML, CSS and JavaScript on GitHub Pages. No server, no database, no build step, no API key.
+x`.
 
 ## Run it on your computer
 
@@ -17,7 +16,7 @@ Run the tests (the second line needs Node 20 or newer):
 
 ```
 python3 -m unittest discover -s tests
-node --test tests/
+node --test tests/logic.test.mjs
 ```
 
 ## Add an area
@@ -59,7 +58,7 @@ Everything is in `js/config.js`.
 
 A night belongs to the date it ends on: 6 PM the day before to 9 AM.
 
-`js/vendor/echarts.min.js` holds only the ECharts parts used here. To rebuild it, bundle `init` from `echarts/core` with `LineChart`, `BarChart`, `GridComponent`, `TooltipComponent`, `MarkLineComponent`, `AriaComponent` and `SVGRenderer`, for example with esbuild (`--bundle --minify --format=esm`).
+`js/vendor/echarts.min.js` holds only the ECharts parts used here. To rebuild it, bundle `init` from `echarts/core` with `LineChart`, `BarChart`, `GridComponent`, `TooltipComponent`, `MarkLineComponent`, `MarkAreaComponent`, `AriaComponent` and `SVGRenderer`, for example with esbuild (`--bundle --minify --format=esm`).
 
 ## Credits
 
