@@ -1,159 +1,1258 @@
 [
-  {"id": "ganderbal-town", "name": "Ganderbal town", "district": "Ganderbal", "latitude": 34.22619, "longitude": 74.77478, "elevation": 1590},
-  {"id": "safapora", "name": "Safapora", "district": "Ganderbal", "latitude": 34.26055, "longitude": 74.66418, "elevation": 1583},
-  {"id": "lar", "name": "Lar", "district": "Ganderbal", "latitude": 34.25681, "longitude": 74.7543, "elevation": 1623},
-  {"id": "kangan", "name": "Kangan", "district": "Ganderbal", "latitude": 34.26523, "longitude": 74.90096, "elevation": 1797},
-  {"id": "sonamarg", "name": "Sonamarg", "district": "Ganderbal", "latitude": 34.3037, "longitude": 75.29816, "elevation": 2689},
-  {"id": "batwina", "name": "Batwina", "district": "Ganderbal", "latitude": 34.214, "longitude": 74.6788, "elevation": 1599},
-  {"id": "kharbagh", "name": "Kharbagh", "district": "Ganderbal", "latitude": 34.21637, "longitude": 74.6649, "elevation": 1597},
-  {"id": "manasbal", "name": "Manasbal", "district": "Ganderbal", "latitude": 34.2542, "longitude": 74.6862, "elevation": 1579},
-  {"id": "kurhama", "name": "Kurhama", "district": "Ganderbal", "latitude": 34.2347, "longitude": 74.7121, "elevation": 1602},
-  {"id": "barusa", "name": "Barusa", "district": "Ganderbal", "latitude": 34.23976, "longitude": 74.7186, "elevation": 1609},
-  {"id": "sainik-school-manasbal", "name": "Sainik School Manasbal", "district": "Ganderbal", "latitude": 34.25083, "longitude": 74.71542, "elevation": 1683},
-  {"id": "gund", "name": "Gund", "district": "Ganderbal", "latitude": 34.25888, "longitude": 75.08733, "elevation": 2134},
-  {"id": "tullamulla", "name": "Tullamulla", "district": "Ganderbal", "latitude": 34.2216, "longitude": 74.73435, "elevation": 1587},
-  {"id": "wakura", "name": "Wakura", "district": "Ganderbal", "latitude": 34.21065, "longitude": 74.69822, "elevation": 1603},
-  {"id": "shallabugh", "name": "Shallabugh", "district": "Ganderbal", "latitude": 34.16762, "longitude": 74.73696, "elevation": 1584},
-  {"id": "gutlibagh", "name": "Gutlibagh", "district": "Ganderbal", "latitude": 34.2757, "longitude": 74.825, "elevation": 1760},
-  {"id": "naranag", "name": "Naranag", "district": "Ganderbal", "latitude": 34.3502, "longitude": 74.9721, "elevation": 2263},
-  {"id": "gagangir", "name": "Gagangir", "district": "Ganderbal", "latitude": 34.2883, "longitude": 75.1946, "elevation": 2357},
-  {"id": "lal-chowk", "name": "Lal Chowk", "district": "Srinagar", "latitude": 34.07121, "longitude": 74.81165, "elevation": 1588},
-  {"id": "hazratbal", "name": "Hazratbal", "district": "Srinagar", "latitude": 34.1272, "longitude": 74.8357, "elevation": 1590},
-  {"id": "nishat", "name": "Nishat", "district": "Srinagar", "latitude": 34.12317, "longitude": 74.88486, "elevation": 1621},
-  {"id": "batamaloo", "name": "Batamaloo", "district": "Srinagar", "latitude": 34.07021, "longitude": 74.79256, "elevation": 1589},
-  {"id": "bemina", "name": "Bemina", "district": "Srinagar", "latitude": 34.0764, "longitude": 74.7682, "elevation": 1586},
-  {"id": "soura", "name": "Soura", "district": "Srinagar", "latitude": 34.1378, "longitude": 74.8021, "elevation": 1594},
-  {"id": "rainawari", "name": "Rainawari", "district": "Srinagar", "latitude": 34.0961, "longitude": 74.8255, "elevation": 1597},
-  {"id": "zakura", "name": "Zakura", "district": "Srinagar", "latitude": 34.15919, "longitude": 74.82948, "elevation": 1607},
-  {"id": "harwan", "name": "Harwan", "district": "Srinagar", "latitude": 34.15676, "longitude": 74.89312, "elevation": 1636},
-  {"id": "khonmoh", "name": "Khonmoh", "district": "Srinagar", "latitude": 34.05786, "longitude": 74.94992, "elevation": 1639},
-  {"id": "shalteng", "name": "Shalteng", "district": "Srinagar", "latitude": 34.11184, "longitude": 74.74871, "elevation": 1587},
-  {"id": "chanapora", "name": "Chanapora (Natipora)", "district": "Srinagar", "latitude": 34.04732, "longitude": 74.81385, "elevation": 1590},
-  {"id": "eidgah", "name": "Eidgah", "district": "Srinagar", "latitude": 34.10326, "longitude": 74.79393, "elevation": 1583},
-  {"id": "khanyar", "name": "Khanyar", "district": "Srinagar", "latitude": 34.0892, "longitude": 74.81961, "elevation": 1589},
-  {"id": "pantha-chowk", "name": "Pantha Chowk", "district": "Srinagar", "latitude": 34.04031, "longitude": 74.88799, "elevation": 1603},
-  {"id": "budgam-town", "name": "Budgam town", "district": "Budgam", "latitude": 34.01524, "longitude": 74.72074, "elevation": 1641},
-  {"id": "beerwah", "name": "Beerwah", "district": "Budgam", "latitude": 34.01238, "longitude": 74.59563, "elevation": 1734},
-  {"id": "chadoora", "name": "Chadoora", "district": "Budgam", "latitude": 33.94539, "longitude": 74.79714, "elevation": 1626},
-  {"id": "charari-sharief", "name": "Charari Sharief", "district": "Budgam", "latitude": 33.86319, "longitude": 74.76524, "elevation": 1959},
-  {"id": "doodhpathri", "name": "Doodhpathri", "district": "Budgam", "latitude": 33.8614, "longitude": 74.5672, "elevation": 2673},
-  {"id": "khansahib", "name": "Khansahib", "district": "Budgam", "latitude": 33.93284, "longitude": 74.65669, "elevation": 2033},
-  {"id": "khag", "name": "Khag", "district": "Budgam", "latitude": 33.99904, "longitude": 74.53588, "elevation": 1929},
-  {"id": "narbal", "name": "Narbal", "district": "Budgam", "latitude": 34.11572, "longitude": 74.67194, "elevation": 1586},
-  {"id": "nagam", "name": "Nagam", "district": "Budgam", "latitude": 33.92637, "longitude": 74.79189, "elevation": 1670},
-  {"id": "soibugh", "name": "Soibugh", "district": "Budgam", "latitude": 34.0749, "longitude": 74.7041, "elevation": 1590},
-  {"id": "yusmarg", "name": "Yusmarg", "district": "Budgam", "latitude": 33.8214, "longitude": 74.6677, "elevation": 2388},
-  {"id": "bk-pora", "name": "BK Pora", "district": "Budgam", "latitude": 34.00796, "longitude": 74.82739, "elevation": 1596},
-  {"id": "magam", "name": "Magam", "district": "Budgam", "latitude": 34.0933, "longitude": 74.5916, "elevation": 1594},
-  {"id": "pakherpora", "name": "Pakherpora", "district": "Budgam", "latitude": 33.81375, "longitude": 74.76859, "elevation": 2065},
-  {"id": "rathsun", "name": "Rathsun", "district": "Budgam", "latitude": 34.05873, "longitude": 74.59386, "elevation": 1645},
-  {"id": "waterhail", "name": "Waterhail", "district": "Budgam", "latitude": 33.98687, "longitude": 74.65007, "elevation": 1868},
-  {"id": "surasyar", "name": "Surasyar", "district": "Budgam", "latitude": 33.88814, "longitude": 74.69248, "elevation": 1995},
-  {"id": "baramulla-town", "name": "Baramulla town", "district": "Baramulla", "latitude": 34.209, "longitude": 74.34285, "elevation": 1581},
-  {"id": "sopore", "name": "Sopore", "district": "Baramulla", "latitude": 34.28671, "longitude": 74.47228, "elevation": 1586},
-  {"id": "pattan", "name": "Pattan", "district": "Baramulla", "latitude": 34.16125, "longitude": 74.55634, "elevation": 1591},
-  {"id": "uri", "name": "Uri", "district": "Baramulla", "latitude": 34.086, "longitude": 74.032, "elevation": 1329},
-  {"id": "tangmarg", "name": "Tangmarg", "district": "Baramulla", "latitude": 34.05887, "longitude": 74.42282, "elevation": 2176},
-  {"id": "gulmarg", "name": "Gulmarg", "district": "Baramulla", "latitude": 34.05363, "longitude": 74.38188, "elevation": 2672},
-  {"id": "kunzer", "name": "Kunzer", "district": "Baramulla", "latitude": 34.09519, "longitude": 74.49995, "elevation": 1786},
-  {"id": "boniyar", "name": "Boniyar", "district": "Baramulla", "latitude": 34.14005, "longitude": 74.18286, "elevation": 1489},
-  {"id": "watergam", "name": "Watergam", "district": "Baramulla", "latitude": 34.31944, "longitude": 74.37361, "elevation": 1594},
-  {"id": "bomai", "name": "Bomai", "district": "Baramulla", "latitude": 34.36106, "longitude": 74.42274, "elevation": 1590},
-  {"id": "kreeri", "name": "Kreeri", "district": "Baramulla", "latitude": 34.17007, "longitude": 74.47161, "elevation": 1731},
-  {"id": "wagoora", "name": "Wagoora", "district": "Baramulla", "latitude": 34.1737, "longitude": 74.4325, "elevation": 1649},
-  {"id": "rohama", "name": "Rohama", "district": "Baramulla", "latitude": 34.2749, "longitude": 74.3549, "elevation": 1616},
-  {"id": "dangerpora", "name": "Dangerpora", "district": "Baramulla", "latitude": 34.33216, "longitude": 74.46581, "elevation": 1586},
-  {"id": "panzipora", "name": "Panzipora (Khoie)", "district": "Baramulla", "latitude": 34.25611, "longitude": 74.49805, "elevation": 1588},
-  {"id": "sheeri", "name": "Sheeri (Narwav)", "district": "Baramulla", "latitude": 34.1834, "longitude": 74.3082, "elevation": 1570},
-  {"id": "singhpora", "name": "Singhpora", "district": "Baramulla", "latitude": 34.1477, "longitude": 74.61684, "elevation": 1584},
-  {"id": "sangrama", "name": "Sangrama", "district": "Baramulla", "latitude": 34.22645, "longitude": 74.4652, "elevation": 1594},
-  {"id": "dangiwacha", "name": "Dangiwacha", "district": "Baramulla", "latitude": 34.315, "longitude": 74.34554, "elevation": 1602},
-  {"id": "kawarhama", "name": "Kawarhama", "district": "Baramulla", "latitude": 34.06747, "longitude": 74.52875, "elevation": 1735},
-  {"id": "lachipora", "name": "Lachipora", "district": "Baramulla", "latitude": 34.17894, "longitude": 74.09002, "elevation": 1850},
-  {"id": "bandipora-town", "name": "Bandipora town", "district": "Bandipora", "latitude": 34.41728, "longitude": 74.64308, "elevation": 1601},
-  {"id": "sumbal", "name": "Sumbal", "district": "Bandipora", "latitude": 34.23072, "longitude": 74.6472, "elevation": 1586},
-  {"id": "hajin", "name": "Hajin", "district": "Bandipora", "latitude": 34.29895, "longitude": 74.61681, "elevation": 1582},
-  {"id": "gurez", "name": "Gurez (Dawar)", "district": "Bandipora", "latitude": 34.63321, "longitude": 74.83076, "elevation": 2414},
-  {"id": "tulail", "name": "Tulail (Badoab)", "district": "Bandipora", "latitude": 34.52975, "longitude": 75.16912, "elevation": 2825},
-  {"id": "ajas", "name": "Ajas", "district": "Bandipora", "latitude": 34.33158, "longitude": 74.68014, "elevation": 1630},
-  {"id": "naidkhai", "name": "Naidkhai", "district": "Bandipora", "latitude": 34.24786, "longitude": 74.56426, "elevation": 1580},
-  {"id": "kunan", "name": "Kunan", "district": "Bandipora", "latitude": 34.41532, "longitude": 74.67405, "elevation": 1672},
-  {"id": "shilvat", "name": "Shilvat", "district": "Bandipora", "latitude": 34.20278, "longitude": 74.65706, "elevation": 1584},
-  {"id": "aloosa", "name": "Aloosa", "district": "Bandipora", "latitude": 34.4275, "longitude": 74.5417, "elevation": 1647},
-  {"id": "arin", "name": "Arin", "district": "Bandipora", "latitude": 34.4173, "longitude": 74.69713, "elevation": 1733},
-  {"id": "bonakoot", "name": "Bonakoot", "district": "Bandipora", "latitude": 34.46851, "longitude": 74.66949, "elevation": 1769},
-  {"id": "bagtore", "name": "Bagtore", "district": "Bandipora", "latitude": 34.67057, "longitude": 74.67495, "elevation": 2360},
-  {"id": "badugam", "name": "Badugam", "district": "Bandipora", "latitude": 34.5561, "longitude": 75.0549, "elevation": 2744},
-  {"id": "kupwara-town", "name": "Kupwara town", "district": "Kupwara", "latitude": 34.52856, "longitude": 74.26396, "elevation": 1656},
-  {"id": "handwara", "name": "Handwara", "district": "Kupwara", "latitude": 34.39677, "longitude": 74.28138, "elevation": 1605},
-  {"id": "lolab", "name": "Lolab (Sogam)", "district": "Kupwara", "latitude": 34.50137, "longitude": 74.38228, "elevation": 1725},
-  {"id": "tangdhar", "name": "Tangdhar", "district": "Kupwara", "latitude": 34.3979, "longitude": 73.85984, "elevation": 1842},
-  {"id": "teetwal", "name": "Teetwal", "district": "Kupwara", "latitude": 34.39351, "longitude": 73.77416, "elevation": 1079},
-  {"id": "keran", "name": "Keran", "district": "Kupwara", "latitude": 34.65371, "longitude": 73.95308, "elevation": 1555},
-  {"id": "machil", "name": "Machil", "district": "Kupwara", "latitude": 34.65044, "longitude": 74.44759, "elevation": 2382},
-  {"id": "kralpora", "name": "Kralpora", "district": "Kupwara", "latitude": 34.50158, "longitude": 74.11116, "elevation": 1800},
-  {"id": "trehgam", "name": "Trehgam", "district": "Kupwara", "latitude": 34.51455, "longitude": 74.17417, "elevation": 1699},
-  {"id": "kalaroos", "name": "Kalaroos", "district": "Kupwara", "latitude": 34.5731, "longitude": 74.32101, "elevation": 1753},
-  {"id": "villgam", "name": "Villgam", "district": "Kupwara", "latitude": 34.47778, "longitude": 74.15278, "elevation": 1768},
-  {"id": "langate", "name": "Langate", "district": "Kupwara", "latitude": 34.3748, "longitude": 74.3063, "elevation": 1602},
-  {"id": "lalpora", "name": "Lalpora", "district": "Kupwara", "latitude": 34.5437, "longitude": 74.4658, "elevation": 1912},
-  {"id": "drugmulla", "name": "Drugmulla", "district": "Kupwara", "latitude": 34.4865, "longitude": 74.2868, "elevation": 1614},
-  {"id": "tarathpora", "name": "Tarathpora", "district": "Kupwara", "latitude": 34.46692, "longitude": 74.11447, "elevation": 1850},
-  {"id": "zachaldara", "name": "Zachaldara", "district": "Kupwara", "latitude": 34.40614, "longitude": 74.19919, "elevation": 1658},
-  {"id": "kralgund", "name": "Kralgund", "district": "Kupwara", "latitude": 34.35359, "longitude": 74.34341, "elevation": 1599},
-  {"id": "qalamabad", "name": "Qalamabad", "district": "Kupwara", "latitude": 34.3549, "longitude": 74.2325, "elevation": 1704},
-  {"id": "chowkibal", "name": "Chowkibal", "district": "Kupwara", "latitude": 34.4718, "longitude": 74.0472, "elevation": 1973},
-  {"id": "pulwama-town", "name": "Pulwama town", "district": "Pulwama", "latitude": 33.87405, "longitude": 74.89955, "elevation": 1648},
-  {"id": "pampore", "name": "Pampore", "district": "Pulwama", "latitude": 34.01515, "longitude": 74.91895, "elevation": 1594},
-  {"id": "awantipora", "name": "Awantipora", "district": "Pulwama", "latitude": 33.91978, "longitude": 75.01515, "elevation": 1599},
-  {"id": "tral", "name": "Tral", "district": "Pulwama", "latitude": 33.92708, "longitude": 75.11585, "elevation": 1710},
-  {"id": "kakapora", "name": "Kakapora", "district": "Pulwama", "latitude": 33.948, "longitude": 74.9276, "elevation": 1593},
-  {"id": "khrew", "name": "Khrew", "district": "Pulwama", "latitude": 34.01886, "longitude": 74.99914, "elevation": 1625},
-  {"id": "litter", "name": "Litter", "district": "Pulwama", "latitude": 33.81396, "longitude": 75.00651, "elevation": 1602},
-  {"id": "aripal", "name": "Aripal", "district": "Pulwama", "latitude": 34.02024, "longitude": 75.07103, "elevation": 1895},
-  {"id": "pinglena", "name": "Pinglena", "district": "Pulwama", "latitude": 33.90404, "longitude": 74.92566, "elevation": 1596},
-  {"id": "dadsara", "name": "Dadsara", "district": "Pulwama", "latitude": 33.9039, "longitude": 75.0872, "elevation": 1628},
-  {"id": "rajpora", "name": "Rajpora", "district": "Pulwama", "latitude": 33.82426, "longitude": 74.85314, "elevation": 1798},
-  {"id": "shopian-town", "name": "Shopian town", "district": "Shopian", "latitude": 33.71723, "longitude": 74.83413, "elevation": 2053},
-  {"id": "zainapora", "name": "Zainapora", "district": "Shopian", "latitude": 33.77709, "longitude": 75.00737, "elevation": 1605},
-  {"id": "keller", "name": "Keller", "district": "Shopian", "latitude": 33.77555, "longitude": 74.76113, "elevation": 2121},
-  {"id": "heerpora", "name": "Heerpora", "district": "Shopian", "latitude": 33.6741, "longitude": 74.73052, "elevation": 2318},
-  {"id": "sedow", "name": "Sedow", "district": "Shopian", "latitude": 33.6679, "longitude": 74.78671, "elevation": 2295},
-  {"id": "chitragam", "name": "Chitragam", "district": "Shopian", "latitude": 33.77511, "longitude": 74.9109, "elevation": 1790},
-  {"id": "reban", "name": "Reban", "district": "Shopian", "latitude": 33.75131, "longitude": 74.99398, "elevation": 1666},
-  {"id": "kachdoora", "name": "Kachdoora", "district": "Shopian", "latitude": 33.681, "longitude": 74.8825, "elevation": 1998},
-  {"id": "imam-sahib", "name": "Imam Sahib", "district": "Shopian", "latitude": 33.7443, "longitude": 74.9106, "elevation": 1888},
-  {"id": "hermain", "name": "Hermain", "district": "Shopian", "latitude": 33.70663, "longitude": 74.93923, "elevation": 1845},
-  {"id": "keegam", "name": "Keegam", "district": "Shopian", "latitude": 33.78731, "longitude": 74.86605, "elevation": 1828},
-  {"id": "ramnagri", "name": "Ramnagri", "district": "Shopian", "latitude": 33.668, "longitude": 74.8469, "elevation": 2103},
-  {"id": "kulgam-town", "name": "Kulgam town", "district": "Kulgam", "latitude": 33.64456, "longitude": 75.01923, "elevation": 1751},
-  {"id": "aharbal", "name": "Aharbal", "district": "Kulgam", "latitude": 33.64414, "longitude": 74.77759, "elevation": 2353},
-  {"id": "damhal-hanjipora", "name": "Damhal Hanjipora", "district": "Kulgam", "latitude": 33.61274, "longitude": 74.92597, "elevation": 1922},
-  {"id": "manzgam", "name": "Manzgam", "district": "Kulgam", "latitude": 33.62022, "longitude": 74.85609, "elevation": 2073},
-  {"id": "devsar", "name": "Devsar", "district": "Kulgam", "latitude": 33.6342, "longitude": 75.0819, "elevation": 1663},
-  {"id": "yaripora", "name": "Yaripora", "district": "Kulgam", "latitude": 33.72249, "longitude": 75.0181, "elevation": 1661},
-  {"id": "frisal", "name": "Frisal", "district": "Kulgam", "latitude": 33.75581, "longitude": 75.04211, "elevation": 1600},
-  {"id": "qaimoh", "name": "Qaimoh", "district": "Kulgam", "latitude": 33.71967, "longitude": 75.08107, "elevation": 1597},
-  {"id": "pahloo", "name": "Pahloo", "district": "Kulgam", "latitude": 33.6365, "longitude": 75.0488, "elevation": 1694},
-  {"id": "behibagh", "name": "Behibagh", "district": "Kulgam", "latitude": 33.7077, "longitude": 74.97087, "elevation": 1802},
-  {"id": "pombay", "name": "Pombay", "district": "Kulgam", "latitude": 33.6465, "longitude": 74.9379, "elevation": 1859},
-  {"id": "anantnag-town", "name": "Anantnag town", "district": "Anantnag", "latitude": 33.73068, "longitude": 75.15418, "elevation": 1602},
-  {"id": "bijbehara", "name": "Bijbehara", "district": "Anantnag", "latitude": 33.79378, "longitude": 75.107, "elevation": 1602},
-  {"id": "pahalgam", "name": "Pahalgam", "district": "Anantnag", "latitude": 34.01592, "longitude": 75.31899, "elevation": 2136},
-  {"id": "kokernag", "name": "Kokernag", "district": "Anantnag", "latitude": 33.57847, "longitude": 75.3181, "elevation": 1943},
-  {"id": "verinag", "name": "Verinag", "district": "Anantnag", "latitude": 33.53772, "longitude": 75.25032, "elevation": 1872},
-  {"id": "mattan", "name": "Mattan", "district": "Anantnag", "latitude": 33.76302, "longitude": 75.20898, "elevation": 1641},
-  {"id": "achabal", "name": "Achabal", "district": "Anantnag", "latitude": 33.6839, "longitude": 75.2195, "elevation": 1661},
-  {"id": "qazigund", "name": "Qazigund", "district": "Anantnag", "latitude": 33.5935, "longitude": 75.1658, "elevation": 1729},
-  {"id": "dooru", "name": "Dooru", "district": "Anantnag", "latitude": 33.57672, "longitude": 75.22304, "elevation": 1789},
-  {"id": "aishmuqam", "name": "Aishmuqam", "district": "Anantnag", "latitude": 33.8633, "longitude": 75.2819, "elevation": 1870},
-  {"id": "shangus", "name": "Shangus", "district": "Anantnag", "latitude": 33.69686, "longitude": 75.28366, "elevation": 1728},
-  {"id": "larnoo", "name": "Larnoo", "district": "Anantnag", "latitude": 33.625, "longitude": 75.3713, "elevation": 2139},
-  {"id": "daksum", "name": "Daksum", "district": "Anantnag", "latitude": 33.6092, "longitude": 75.4148, "elevation": 2250},
-  {"id": "aru", "name": "Aru", "district": "Anantnag", "latitude": 34.0903, "longitude": 75.2624, "elevation": 2413},
-  {"id": "sallar", "name": "Sallar", "district": "Anantnag", "latitude": 33.87888, "longitude": 75.24847, "elevation": 1812},
-  {"id": "srigufwara", "name": "Srigufwara", "district": "Anantnag", "latitude": 33.8158, "longitude": 75.2135, "elevation": 1691},
-  {"id": "kapran", "name": "Kapran", "district": "Anantnag", "latitude": 33.47519, "longitude": 75.35248, "elevation": 2118},
-  {"id": "ahlan", "name": "Ahlan", "district": "Anantnag", "latitude": 33.494, "longitude": 75.403, "elevation": 2456},
-  {"id": "chandanwari", "name": "Chandanwari", "district": "Anantnag", "latitude": 34.0804, "longitude": 75.4176, "elevation": 2832}
+  {
+    "id": "ganderbal-town",
+    "name": "Ganderbal town",
+    "district": "Ganderbal",
+    "latitude": 34.22619,
+    "longitude": 74.77478,
+    "elevation": 1590
+  },
+  {
+    "id": "safapora",
+    "name": "Safapora",
+    "district": "Ganderbal",
+    "latitude": 34.26055,
+    "longitude": 74.66418,
+    "elevation": 1583
+  },
+  {
+    "id": "lar",
+    "name": "Lar",
+    "district": "Ganderbal",
+    "latitude": 34.25681,
+    "longitude": 74.7543,
+    "elevation": 1623
+  },
+  {
+    "id": "kangan",
+    "name": "Kangan",
+    "district": "Ganderbal",
+    "latitude": 34.26523,
+    "longitude": 74.90096,
+    "elevation": 1797
+  },
+  {
+    "id": "sonamarg",
+    "name": "Sonamarg",
+    "district": "Ganderbal",
+    "latitude": 34.3037,
+    "longitude": 75.29816,
+    "elevation": 2689
+  },
+  {
+    "id": "batwina",
+    "name": "Batwina",
+    "district": "Ganderbal",
+    "latitude": 34.214,
+    "longitude": 74.6788,
+    "elevation": 1599
+  },
+  {
+    "id": "kharbagh",
+    "name": "Kharbagh",
+    "district": "Ganderbal",
+    "latitude": 34.21637,
+    "longitude": 74.6649,
+    "elevation": 1597
+  },
+  {
+    "id": "manasbal",
+    "name": "Manasbal",
+    "district": "Ganderbal",
+    "latitude": 34.2542,
+    "longitude": 74.6862,
+    "elevation": 1579
+  },
+  {
+    "id": "kurhama",
+    "name": "Kurhama",
+    "district": "Ganderbal",
+    "latitude": 34.2347,
+    "longitude": 74.7121,
+    "elevation": 1602
+  },
+  {
+    "id": "barusa",
+    "name": "Barusa",
+    "district": "Ganderbal",
+    "latitude": 34.23976,
+    "longitude": 74.7186,
+    "elevation": 1609
+  },
+  {
+    "id": "sainik-school-manasbal",
+    "name": "Sainik School Manasbal",
+    "district": "Ganderbal",
+    "latitude": 34.25083,
+    "longitude": 74.71542,
+    "elevation": 1683
+  },
+  {
+    "id": "gund",
+    "name": "Gund",
+    "district": "Ganderbal",
+    "latitude": 34.25888,
+    "longitude": 75.08733,
+    "elevation": 2134
+  },
+  {
+    "id": "tullamulla",
+    "name": "Tullamulla",
+    "district": "Ganderbal",
+    "latitude": 34.2216,
+    "longitude": 74.73435,
+    "elevation": 1587
+  },
+  {
+    "id": "wakura",
+    "name": "Wakura",
+    "district": "Ganderbal",
+    "latitude": 34.21065,
+    "longitude": 74.69822,
+    "elevation": 1603
+  },
+  {
+    "id": "shallabugh",
+    "name": "Shallabugh",
+    "district": "Ganderbal",
+    "latitude": 34.16762,
+    "longitude": 74.73696,
+    "elevation": 1584
+  },
+  {
+    "id": "gutlibagh",
+    "name": "Gutlibagh",
+    "district": "Ganderbal",
+    "latitude": 34.2757,
+    "longitude": 74.825,
+    "elevation": 1760
+  },
+  {
+    "id": "naranag",
+    "name": "Naranag",
+    "district": "Ganderbal",
+    "latitude": 34.3502,
+    "longitude": 74.9721,
+    "elevation": 2263
+  },
+  {
+    "id": "gagangir",
+    "name": "Gagangir",
+    "district": "Ganderbal",
+    "latitude": 34.2883,
+    "longitude": 75.1946,
+    "elevation": 2357
+  },
+  {
+    "id": "lal-chowk",
+    "name": "Lal Chowk",
+    "district": "Srinagar",
+    "latitude": 34.07121,
+    "longitude": 74.81165,
+    "elevation": 1588
+  },
+  {
+    "id": "hazratbal",
+    "name": "Hazratbal",
+    "district": "Srinagar",
+    "latitude": 34.1272,
+    "longitude": 74.8357,
+    "elevation": 1590
+  },
+  {
+    "id": "nishat",
+    "name": "Nishat",
+    "district": "Srinagar",
+    "latitude": 34.12317,
+    "longitude": 74.88486,
+    "elevation": 1621
+  },
+  {
+    "id": "batamaloo",
+    "name": "Batamaloo",
+    "district": "Srinagar",
+    "latitude": 34.07021,
+    "longitude": 74.79256,
+    "elevation": 1589
+  },
+  {
+    "id": "bemina",
+    "name": "Bemina",
+    "district": "Srinagar",
+    "latitude": 34.0764,
+    "longitude": 74.7682,
+    "elevation": 1586
+  },
+  {
+    "id": "soura",
+    "name": "Soura",
+    "district": "Srinagar",
+    "latitude": 34.1378,
+    "longitude": 74.8021,
+    "elevation": 1594
+  },
+  {
+    "id": "rainawari",
+    "name": "Rainawari",
+    "district": "Srinagar",
+    "latitude": 34.0961,
+    "longitude": 74.8255,
+    "elevation": 1597
+  },
+  {
+    "id": "zakura",
+    "name": "Zakura",
+    "district": "Srinagar",
+    "latitude": 34.15919,
+    "longitude": 74.82948,
+    "elevation": 1607
+  },
+  {
+    "id": "harwan",
+    "name": "Harwan",
+    "district": "Srinagar",
+    "latitude": 34.15676,
+    "longitude": 74.89312,
+    "elevation": 1636
+  },
+  {
+    "id": "khonmoh",
+    "name": "Khonmoh",
+    "district": "Srinagar",
+    "latitude": 34.05786,
+    "longitude": 74.94992,
+    "elevation": 1639
+  },
+  {
+    "id": "shalteng",
+    "name": "Shalteng",
+    "district": "Srinagar",
+    "latitude": 34.11184,
+    "longitude": 74.74871,
+    "elevation": 1587
+  },
+  {
+    "id": "chanapora",
+    "name": "Chanapora (Natipora)",
+    "district": "Srinagar",
+    "latitude": 34.04732,
+    "longitude": 74.81385,
+    "elevation": 1590
+  },
+  {
+    "id": "eidgah",
+    "name": "Eidgah",
+    "district": "Srinagar",
+    "latitude": 34.10326,
+    "longitude": 74.79393,
+    "elevation": 1583
+  },
+  {
+    "id": "khanyar",
+    "name": "Khanyar",
+    "district": "Srinagar",
+    "latitude": 34.0892,
+    "longitude": 74.81961,
+    "elevation": 1589
+  },
+  {
+    "id": "pantha-chowk",
+    "name": "Pantha Chowk",
+    "district": "Srinagar",
+    "latitude": 34.04031,
+    "longitude": 74.88799,
+    "elevation": 1603
+  },
+  {
+    "id": "budgam-town",
+    "name": "Budgam town",
+    "district": "Budgam",
+    "latitude": 34.01524,
+    "longitude": 74.72074,
+    "elevation": 1641
+  },
+  {
+    "id": "beerwah",
+    "name": "Beerwah",
+    "district": "Budgam",
+    "latitude": 34.01238,
+    "longitude": 74.59563,
+    "elevation": 1734
+  },
+  {
+    "id": "chadoora",
+    "name": "Chadoora",
+    "district": "Budgam",
+    "latitude": 33.94539,
+    "longitude": 74.79714,
+    "elevation": 1626
+  },
+  {
+    "id": "charari-sharief",
+    "name": "Charari Sharief",
+    "district": "Budgam",
+    "latitude": 33.86319,
+    "longitude": 74.76524,
+    "elevation": 1959
+  },
+  {
+    "id": "doodhpathri",
+    "name": "Doodhpathri",
+    "district": "Budgam",
+    "latitude": 33.8614,
+    "longitude": 74.5672,
+    "elevation": 2673
+  },
+  {
+    "id": "khansahib",
+    "name": "Khansahib",
+    "district": "Budgam",
+    "latitude": 33.93284,
+    "longitude": 74.65669,
+    "elevation": 2033
+  },
+  {
+    "id": "khag",
+    "name": "Khag",
+    "district": "Budgam",
+    "latitude": 33.99904,
+    "longitude": 74.53588,
+    "elevation": 1929
+  },
+  {
+    "id": "narbal",
+    "name": "Narbal",
+    "district": "Budgam",
+    "latitude": 34.11572,
+    "longitude": 74.67194,
+    "elevation": 1586
+  },
+  {
+    "id": "nagam",
+    "name": "Nagam",
+    "district": "Budgam",
+    "latitude": 33.92637,
+    "longitude": 74.79189,
+    "elevation": 1670
+  },
+  {
+    "id": "soibugh",
+    "name": "Soibugh",
+    "district": "Budgam",
+    "latitude": 34.0749,
+    "longitude": 74.7041,
+    "elevation": 1590
+  },
+  {
+    "id": "yusmarg",
+    "name": "Yusmarg",
+    "district": "Budgam",
+    "latitude": 33.8214,
+    "longitude": 74.6677,
+    "elevation": 2388
+  },
+  {
+    "id": "bk-pora",
+    "name": "BK Pora",
+    "district": "Budgam",
+    "latitude": 34.00796,
+    "longitude": 74.82739,
+    "elevation": 1596
+  },
+  {
+    "id": "magam",
+    "name": "Magam",
+    "district": "Budgam",
+    "latitude": 34.0933,
+    "longitude": 74.5916,
+    "elevation": 1594
+  },
+  {
+    "id": "pakherpora",
+    "name": "Pakherpora",
+    "district": "Budgam",
+    "latitude": 33.81375,
+    "longitude": 74.76859,
+    "elevation": 2065
+  },
+  {
+    "id": "rathsun",
+    "name": "Rathsun",
+    "district": "Budgam",
+    "latitude": 34.05873,
+    "longitude": 74.59386,
+    "elevation": 1645
+  },
+  {
+    "id": "waterhail",
+    "name": "Waterhail",
+    "district": "Budgam",
+    "latitude": 33.98687,
+    "longitude": 74.65007,
+    "elevation": 1868
+  },
+  {
+    "id": "surasyar",
+    "name": "Surasyar",
+    "district": "Budgam",
+    "latitude": 33.88814,
+    "longitude": 74.69248,
+    "elevation": 1995
+  },
+  {
+    "id": "baramulla-town",
+    "name": "Baramulla town",
+    "district": "Baramulla",
+    "latitude": 34.209,
+    "longitude": 74.34285,
+    "elevation": 1581
+  },
+  {
+    "id": "sopore",
+    "name": "Sopore",
+    "district": "Baramulla",
+    "latitude": 34.28671,
+    "longitude": 74.47228,
+    "elevation": 1586
+  },
+  {
+    "id": "pattan",
+    "name": "Pattan",
+    "district": "Baramulla",
+    "latitude": 34.16125,
+    "longitude": 74.55634,
+    "elevation": 1591
+  },
+  {
+    "id": "uri",
+    "name": "Uri",
+    "district": "Baramulla",
+    "latitude": 34.086,
+    "longitude": 74.032,
+    "elevation": 1329
+  },
+  {
+    "id": "tangmarg",
+    "name": "Tangmarg",
+    "district": "Baramulla",
+    "latitude": 34.05887,
+    "longitude": 74.42282,
+    "elevation": 2176
+  },
+  {
+    "id": "gulmarg",
+    "name": "Gulmarg",
+    "district": "Baramulla",
+    "latitude": 34.05363,
+    "longitude": 74.38188,
+    "elevation": 2672
+  },
+  {
+    "id": "kunzer",
+    "name": "Kunzer",
+    "district": "Baramulla",
+    "latitude": 34.09519,
+    "longitude": 74.49995,
+    "elevation": 1786
+  },
+  {
+    "id": "boniyar",
+    "name": "Boniyar",
+    "district": "Baramulla",
+    "latitude": 34.14005,
+    "longitude": 74.18286,
+    "elevation": 1489
+  },
+  {
+    "id": "watergam",
+    "name": "Watergam",
+    "district": "Baramulla",
+    "latitude": 34.31944,
+    "longitude": 74.37361,
+    "elevation": 1594
+  },
+  {
+    "id": "bomai",
+    "name": "Bomai",
+    "district": "Baramulla",
+    "latitude": 34.36106,
+    "longitude": 74.42274,
+    "elevation": 1590
+  },
+  {
+    "id": "kreeri",
+    "name": "Kreeri",
+    "district": "Baramulla",
+    "latitude": 34.17007,
+    "longitude": 74.47161,
+    "elevation": 1731
+  },
+  {
+    "id": "wagoora",
+    "name": "Wagoora",
+    "district": "Baramulla",
+    "latitude": 34.1737,
+    "longitude": 74.4325,
+    "elevation": 1649
+  },
+  {
+    "id": "rohama",
+    "name": "Rohama",
+    "district": "Baramulla",
+    "latitude": 34.2749,
+    "longitude": 74.3549,
+    "elevation": 1616
+  },
+  {
+    "id": "dangerpora",
+    "name": "Dangerpora",
+    "district": "Baramulla",
+    "latitude": 34.33216,
+    "longitude": 74.46581,
+    "elevation": 1586
+  },
+  {
+    "id": "panzipora",
+    "name": "Panzipora (Khoie)",
+    "district": "Baramulla",
+    "latitude": 34.25611,
+    "longitude": 74.49805,
+    "elevation": 1588
+  },
+  {
+    "id": "sheeri",
+    "name": "Sheeri (Narwav)",
+    "district": "Baramulla",
+    "latitude": 34.1834,
+    "longitude": 74.3082,
+    "elevation": 1570
+  },
+  {
+    "id": "singhpora",
+    "name": "Singhpora",
+    "district": "Baramulla",
+    "latitude": 34.1477,
+    "longitude": 74.61684,
+    "elevation": 1584
+  },
+  {
+    "id": "sangrama",
+    "name": "Sangrama",
+    "district": "Baramulla",
+    "latitude": 34.22645,
+    "longitude": 74.4652,
+    "elevation": 1594
+  },
+  {
+    "id": "dangiwacha",
+    "name": "Dangiwacha",
+    "district": "Baramulla",
+    "latitude": 34.315,
+    "longitude": 74.34554,
+    "elevation": 1602
+  },
+  {
+    "id": "kawarhama",
+    "name": "Kawarhama",
+    "district": "Baramulla",
+    "latitude": 34.06747,
+    "longitude": 74.52875,
+    "elevation": 1735
+  },
+  {
+    "id": "lachipora",
+    "name": "Lachipora",
+    "district": "Baramulla",
+    "latitude": 34.17894,
+    "longitude": 74.09002,
+    "elevation": 1850
+  },
+  {
+    "id": "bandipora-town",
+    "name": "Bandipora town",
+    "district": "Bandipora",
+    "latitude": 34.41728,
+    "longitude": 74.64308,
+    "elevation": 1601
+  },
+  {
+    "id": "sumbal",
+    "name": "Sumbal",
+    "district": "Bandipora",
+    "latitude": 34.23072,
+    "longitude": 74.6472,
+    "elevation": 1586
+  },
+  {
+    "id": "hajin",
+    "name": "Hajin",
+    "district": "Bandipora",
+    "latitude": 34.29895,
+    "longitude": 74.61681,
+    "elevation": 1582
+  },
+  {
+    "id": "gurez",
+    "name": "Gurez (Dawar)",
+    "district": "Bandipora",
+    "latitude": 34.63321,
+    "longitude": 74.83076,
+    "elevation": 2414
+  },
+  {
+    "id": "tulail",
+    "name": "Tulail (Badoab)",
+    "district": "Bandipora",
+    "latitude": 34.52975,
+    "longitude": 75.16912,
+    "elevation": 2825
+  },
+  {
+    "id": "ajas",
+    "name": "Ajas",
+    "district": "Bandipora",
+    "latitude": 34.33158,
+    "longitude": 74.68014,
+    "elevation": 1630
+  },
+  {
+    "id": "naidkhai",
+    "name": "Naidkhai",
+    "district": "Bandipora",
+    "latitude": 34.24786,
+    "longitude": 74.56426,
+    "elevation": 1580
+  },
+  {
+    "id": "kunan",
+    "name": "Kunan",
+    "district": "Bandipora",
+    "latitude": 34.41532,
+    "longitude": 74.67405,
+    "elevation": 1672
+  },
+  {
+    "id": "shilvat",
+    "name": "Shilvat",
+    "district": "Bandipora",
+    "latitude": 34.20278,
+    "longitude": 74.65706,
+    "elevation": 1584
+  },
+  {
+    "id": "aloosa",
+    "name": "Aloosa",
+    "district": "Bandipora",
+    "latitude": 34.4275,
+    "longitude": 74.5417,
+    "elevation": 1647
+  },
+  {
+    "id": "arin",
+    "name": "Arin",
+    "district": "Bandipora",
+    "latitude": 34.4173,
+    "longitude": 74.69713,
+    "elevation": 1733
+  },
+  {
+    "id": "bonakoot",
+    "name": "Bonakoot",
+    "district": "Bandipora",
+    "latitude": 34.46851,
+    "longitude": 74.66949,
+    "elevation": 1769
+  },
+  {
+    "id": "bagtore",
+    "name": "Bagtore",
+    "district": "Bandipora",
+    "latitude": 34.67057,
+    "longitude": 74.67495,
+    "elevation": 2360
+  },
+  {
+    "id": "badugam",
+    "name": "Badugam",
+    "district": "Bandipora",
+    "latitude": 34.5561,
+    "longitude": 75.0549,
+    "elevation": 2744
+  },
+  {
+    "id": "kupwara-town",
+    "name": "Kupwara town",
+    "district": "Kupwara",
+    "latitude": 34.52856,
+    "longitude": 74.26396,
+    "elevation": 1656
+  },
+  {
+    "id": "handwara",
+    "name": "Handwara",
+    "district": "Kupwara",
+    "latitude": 34.39677,
+    "longitude": 74.28138,
+    "elevation": 1605
+  },
+  {
+    "id": "lolab",
+    "name": "Lolab (Sogam)",
+    "district": "Kupwara",
+    "latitude": 34.50137,
+    "longitude": 74.38228,
+    "elevation": 1725
+  },
+  {
+    "id": "tangdhar",
+    "name": "Tangdhar",
+    "district": "Kupwara",
+    "latitude": 34.3979,
+    "longitude": 73.85984,
+    "elevation": 1842
+  },
+  {
+    "id": "teetwal",
+    "name": "Teetwal",
+    "district": "Kupwara",
+    "latitude": 34.39351,
+    "longitude": 73.77416,
+    "elevation": 1079
+  },
+  {
+    "id": "keran",
+    "name": "Keran",
+    "district": "Kupwara",
+    "latitude": 34.65371,
+    "longitude": 73.95308,
+    "elevation": 1555
+  },
+  {
+    "id": "machil",
+    "name": "Machil",
+    "district": "Kupwara",
+    "latitude": 34.65044,
+    "longitude": 74.44759,
+    "elevation": 2382
+  },
+  {
+    "id": "kralpora",
+    "name": "Kralpora",
+    "district": "Kupwara",
+    "latitude": 34.50158,
+    "longitude": 74.11116,
+    "elevation": 1800
+  },
+  {
+    "id": "trehgam",
+    "name": "Trehgam",
+    "district": "Kupwara",
+    "latitude": 34.51455,
+    "longitude": 74.17417,
+    "elevation": 1699
+  },
+  {
+    "id": "kalaroos",
+    "name": "Kalaroos",
+    "district": "Kupwara",
+    "latitude": 34.5731,
+    "longitude": 74.32101,
+    "elevation": 1753
+  },
+  {
+    "id": "villgam",
+    "name": "Villgam",
+    "district": "Kupwara",
+    "latitude": 34.47778,
+    "longitude": 74.15278,
+    "elevation": 1768
+  },
+  {
+    "id": "langate",
+    "name": "Langate",
+    "district": "Kupwara",
+    "latitude": 34.3748,
+    "longitude": 74.3063,
+    "elevation": 1602
+  },
+  {
+    "id": "lalpora",
+    "name": "Lalpora",
+    "district": "Kupwara",
+    "latitude": 34.5437,
+    "longitude": 74.4658,
+    "elevation": 1912
+  },
+  {
+    "id": "drugmulla",
+    "name": "Drugmulla",
+    "district": "Kupwara",
+    "latitude": 34.4865,
+    "longitude": 74.2868,
+    "elevation": 1614
+  },
+  {
+    "id": "tarathpora",
+    "name": "Tarathpora",
+    "district": "Kupwara",
+    "latitude": 34.46692,
+    "longitude": 74.11447,
+    "elevation": 1850
+  },
+  {
+    "id": "zachaldara",
+    "name": "Zachaldara",
+    "district": "Kupwara",
+    "latitude": 34.40614,
+    "longitude": 74.19919,
+    "elevation": 1658
+  },
+  {
+    "id": "kralgund",
+    "name": "Kralgund",
+    "district": "Kupwara",
+    "latitude": 34.35359,
+    "longitude": 74.34341,
+    "elevation": 1599
+  },
+  {
+    "id": "qalamabad",
+    "name": "Qalamabad",
+    "district": "Kupwara",
+    "latitude": 34.3549,
+    "longitude": 74.2325,
+    "elevation": 1704
+  },
+  {
+    "id": "chowkibal",
+    "name": "Chowkibal",
+    "district": "Kupwara",
+    "latitude": 34.4718,
+    "longitude": 74.0472,
+    "elevation": 1973
+  },
+  {
+    "id": "pulwama-town",
+    "name": "Pulwama town",
+    "district": "Pulwama",
+    "latitude": 33.87405,
+    "longitude": 74.89955,
+    "elevation": 1648
+  },
+  {
+    "id": "pampore",
+    "name": "Pampore",
+    "district": "Pulwama",
+    "latitude": 34.01515,
+    "longitude": 74.91895,
+    "elevation": 1594
+  },
+  {
+    "id": "awantipora",
+    "name": "Awantipora",
+    "district": "Pulwama",
+    "latitude": 33.91978,
+    "longitude": 75.01515,
+    "elevation": 1599
+  },
+  {
+    "id": "tral",
+    "name": "Tral",
+    "district": "Pulwama",
+    "latitude": 33.92708,
+    "longitude": 75.11585,
+    "elevation": 1710
+  },
+  {
+    "id": "kakapora",
+    "name": "Kakapora",
+    "district": "Pulwama",
+    "latitude": 33.948,
+    "longitude": 74.9276,
+    "elevation": 1593
+  },
+  {
+    "id": "khrew",
+    "name": "Khrew",
+    "district": "Pulwama",
+    "latitude": 34.01886,
+    "longitude": 74.99914,
+    "elevation": 1625
+  },
+  {
+    "id": "litter",
+    "name": "Litter",
+    "district": "Pulwama",
+    "latitude": 33.81396,
+    "longitude": 75.00651,
+    "elevation": 1602
+  },
+  {
+    "id": "aripal",
+    "name": "Aripal",
+    "district": "Pulwama",
+    "latitude": 34.02024,
+    "longitude": 75.07103,
+    "elevation": 1895
+  },
+  {
+    "id": "pinglena",
+    "name": "Pinglena",
+    "district": "Pulwama",
+    "latitude": 33.90404,
+    "longitude": 74.92566,
+    "elevation": 1596
+  },
+  {
+    "id": "dadsara",
+    "name": "Dadsara",
+    "district": "Pulwama",
+    "latitude": 33.9039,
+    "longitude": 75.0872,
+    "elevation": 1628
+  },
+  {
+    "id": "rajpora",
+    "name": "Rajpora",
+    "district": "Pulwama",
+    "latitude": 33.82426,
+    "longitude": 74.85314,
+    "elevation": 1798
+  },
+  {
+    "id": "shopian-town",
+    "name": "Shopian town",
+    "district": "Shopian",
+    "latitude": 33.71723,
+    "longitude": 74.83413,
+    "elevation": 2053
+  },
+  {
+    "id": "zainapora",
+    "name": "Zainapora",
+    "district": "Shopian",
+    "latitude": 33.77709,
+    "longitude": 75.00737,
+    "elevation": 1605
+  },
+  {
+    "id": "keller",
+    "name": "Keller",
+    "district": "Shopian",
+    "latitude": 33.77555,
+    "longitude": 74.76113,
+    "elevation": 2121
+  },
+  {
+    "id": "heerpora",
+    "name": "Heerpora",
+    "district": "Shopian",
+    "latitude": 33.6741,
+    "longitude": 74.73052,
+    "elevation": 2318
+  },
+  {
+    "id": "sedow",
+    "name": "Sedow",
+    "district": "Shopian",
+    "latitude": 33.6679,
+    "longitude": 74.78671,
+    "elevation": 2295
+  },
+  {
+    "id": "chitragam",
+    "name": "Chitragam",
+    "district": "Shopian",
+    "latitude": 33.77511,
+    "longitude": 74.9109,
+    "elevation": 1790
+  },
+  {
+    "id": "reban",
+    "name": "Reban",
+    "district": "Shopian",
+    "latitude": 33.75131,
+    "longitude": 74.99398,
+    "elevation": 1666
+  },
+  {
+    "id": "kachdoora",
+    "name": "Kachdoora",
+    "district": "Shopian",
+    "latitude": 33.681,
+    "longitude": 74.8825,
+    "elevation": 1998
+  },
+  {
+    "id": "imam-sahib",
+    "name": "Imam Sahib",
+    "district": "Shopian",
+    "latitude": 33.7443,
+    "longitude": 74.9106,
+    "elevation": 1888
+  },
+  {
+    "id": "hermain",
+    "name": "Hermain",
+    "district": "Shopian",
+    "latitude": 33.70663,
+    "longitude": 74.93923,
+    "elevation": 1845
+  },
+  {
+    "id": "keegam",
+    "name": "Keegam",
+    "district": "Shopian",
+    "latitude": 33.78731,
+    "longitude": 74.86605,
+    "elevation": 1828
+  },
+  {
+    "id": "ramnagri",
+    "name": "Ramnagri",
+    "district": "Shopian",
+    "latitude": 33.668,
+    "longitude": 74.8469,
+    "elevation": 2103
+  },
+  {
+    "id": "kulgam-town",
+    "name": "Kulgam town",
+    "district": "Kulgam",
+    "latitude": 33.64456,
+    "longitude": 75.01923,
+    "elevation": 1751
+  },
+  {
+    "id": "aharbal",
+    "name": "Aharbal",
+    "district": "Kulgam",
+    "latitude": 33.64414,
+    "longitude": 74.77759,
+    "elevation": 2353
+  },
+  {
+    "id": "damhal-hanjipora",
+    "name": "Damhal Hanjipora",
+    "district": "Kulgam",
+    "latitude": 33.61274,
+    "longitude": 74.92597,
+    "elevation": 1922
+  },
+  {
+    "id": "manzgam",
+    "name": "Manzgam",
+    "district": "Kulgam",
+    "latitude": 33.62022,
+    "longitude": 74.85609,
+    "elevation": 2073
+  },
+  {
+    "id": "devsar",
+    "name": "Devsar",
+    "district": "Kulgam",
+    "latitude": 33.6342,
+    "longitude": 75.0819,
+    "elevation": 1663
+  },
+  {
+    "id": "yaripora",
+    "name": "Yaripora",
+    "district": "Kulgam",
+    "latitude": 33.72249,
+    "longitude": 75.0181,
+    "elevation": 1661
+  },
+  {
+    "id": "frisal",
+    "name": "Frisal",
+    "district": "Kulgam",
+    "latitude": 33.75581,
+    "longitude": 75.04211,
+    "elevation": 1600
+  },
+  {
+    "id": "qaimoh",
+    "name": "Qaimoh",
+    "district": "Kulgam",
+    "latitude": 33.71967,
+    "longitude": 75.08107,
+    "elevation": 1597
+  },
+  {
+    "id": "pahloo",
+    "name": "Pahloo",
+    "district": "Kulgam",
+    "latitude": 33.6365,
+    "longitude": 75.0488,
+    "elevation": 1694
+  },
+  {
+    "id": "behibagh",
+    "name": "Behibagh",
+    "district": "Kulgam",
+    "latitude": 33.7077,
+    "longitude": 74.97087,
+    "elevation": 1802
+  },
+  {
+    "id": "pombay",
+    "name": "Pombay",
+    "district": "Kulgam",
+    "latitude": 33.6465,
+    "longitude": 74.9379,
+    "elevation": 1859
+  },
+  {
+    "id": "anantnag-town",
+    "name": "Anantnag town",
+    "district": "Anantnag",
+    "latitude": 33.73068,
+    "longitude": 75.15418,
+    "elevation": 1602
+  },
+  {
+    "id": "bijbehara",
+    "name": "Bijbehara",
+    "district": "Anantnag",
+    "latitude": 33.79378,
+    "longitude": 75.107,
+    "elevation": 1602
+  },
+  {
+    "id": "pahalgam",
+    "name": "Pahalgam",
+    "district": "Anantnag",
+    "latitude": 34.01592,
+    "longitude": 75.31899,
+    "elevation": 2136
+  },
+  {
+    "id": "kokernag",
+    "name": "Kokernag",
+    "district": "Anantnag",
+    "latitude": 33.57847,
+    "longitude": 75.3181,
+    "elevation": 1943
+  },
+  {
+    "id": "verinag",
+    "name": "Verinag",
+    "district": "Anantnag",
+    "latitude": 33.53772,
+    "longitude": 75.25032,
+    "elevation": 1872
+  },
+  {
+    "id": "mattan",
+    "name": "Mattan",
+    "district": "Anantnag",
+    "latitude": 33.76302,
+    "longitude": 75.20898,
+    "elevation": 1641
+  },
+  {
+    "id": "achabal",
+    "name": "Achabal",
+    "district": "Anantnag",
+    "latitude": 33.6839,
+    "longitude": 75.2195,
+    "elevation": 1661
+  },
+  {
+    "id": "qazigund",
+    "name": "Qazigund",
+    "district": "Anantnag",
+    "latitude": 33.5935,
+    "longitude": 75.1658,
+    "elevation": 1729
+  },
+  {
+    "id": "dooru",
+    "name": "Dooru",
+    "district": "Anantnag",
+    "latitude": 33.57672,
+    "longitude": 75.22304,
+    "elevation": 1789
+  },
+  {
+    "id": "aishmuqam",
+    "name": "Aishmuqam",
+    "district": "Anantnag",
+    "latitude": 33.8633,
+    "longitude": 75.2819,
+    "elevation": 1870
+  },
+  {
+    "id": "shangus",
+    "name": "Shangus",
+    "district": "Anantnag",
+    "latitude": 33.69686,
+    "longitude": 75.28366,
+    "elevation": 1728
+  },
+  {
+    "id": "larnoo",
+    "name": "Larnoo",
+    "district": "Anantnag",
+    "latitude": 33.625,
+    "longitude": 75.3713,
+    "elevation": 2139
+  },
+  {
+    "id": "daksum",
+    "name": "Daksum",
+    "district": "Anantnag",
+    "latitude": 33.6092,
+    "longitude": 75.4148,
+    "elevation": 2250
+  },
+  {
+    "id": "aru",
+    "name": "Aru",
+    "district": "Anantnag",
+    "latitude": 34.0903,
+    "longitude": 75.2624,
+    "elevation": 2413
+  },
+  {
+    "id": "sallar",
+    "name": "Sallar",
+    "district": "Anantnag",
+    "latitude": 33.87888,
+    "longitude": 75.24847,
+    "elevation": 1812
+  },
+  {
+    "id": "srigufwara",
+    "name": "Srigufwara",
+    "district": "Anantnag",
+    "latitude": 33.8158,
+    "longitude": 75.2135,
+    "elevation": 1691
+  },
+  {
+    "id": "kapran",
+    "name": "Kapran",
+    "district": "Anantnag",
+    "latitude": 33.47519,
+    "longitude": 75.35248,
+    "elevation": 2118
+  },
+  {
+    "id": "ahlan",
+    "name": "Ahlan",
+    "district": "Anantnag",
+    "latitude": 33.494,
+    "longitude": 75.403,
+    "elevation": 2456
+  },
+  {
+    "id": "chandanwari",
+    "name": "Chandanwari",
+    "district": "Anantnag",
+    "latitude": 34.0804,
+    "longitude": 75.4176,
+    "elevation": 2832
+  }
 ]
