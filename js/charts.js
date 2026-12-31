@@ -60,7 +60,7 @@ export function monthChart(history) {
     const warmest = high.indexOf(Math.max(...high.filter((v) => v !== null)));
     /** Every point has its number in the 10-day view. In the longer views only the warmest day and the coldest night do. */
     const lineOf = (name, values, color, type, marked, position) => ({
-      name, type: "line", smooth: 0.3, smoothMonotone: "x", symbol: "circle", showSymbol: true, z: 4,
+      name, type: "line", smooth: 0.3, smoothMonotone: "x", symbol: "circle", showSymbol: true, z: 6,
       data: values.map((value, i) => ({ value, symbolSize: all || i === marked ? 10 : 0,
         label: { show: value !== null && (all || i === marked), position,
           align: all ? "center" : i < 3 ? "left" : i > days - 4 ? "right" : "center", distance: 6, formatter: degree(value ?? 0),
@@ -88,14 +88,15 @@ export function monthChart(history) {
       } },
       series: [
         // The band: an unseen line at the low, with the gap up to the high stacked on it.
-        { type: "line", smooth: 0.3, smoothMonotone: "x", stack: "band", stackStrategy: "all", data: low.map((v, i) => (high[i] === null ? null : v)), symbol: "none", lineStyle: { opacity: 0 }, silent: true },
+        { type: "line", smooth: 0.3, smoothMonotone: "x", stack: "band", stackStrategy: "all", data: low.map((v, i) => (high[i] === null ? null : v)), symbol: "none", lineStyle: { opacity: 0 }, silent: true,
+          // The zero line sits here so that the numbers are drawn on top of it.
+          markLine: { silent: true, symbol: "none", animation: false, data: [{ yAxis: 0 }], label: { show: false },
+            lineStyle: { color: css("--ink"), width: 2, type: "solid" } } },
         { type: "line", smooth: 0.3, smoothMonotone: "x", stack: "band", stackStrategy: "all", data: high.map((v, i) => (v === null || low[i] === null ? null : v - low[i])), symbol: "none",
           lineStyle: { opacity: 0 }, areaStyle: { opacity: 0.16, color: { type: "linear", x: 0, y: 0, x2: 0, y2: 1,
             colorStops: [{ offset: 0, color: css("--high") }, { offset: 1, color: css("--low") }] } }, silent: true },
         { ...lineOf("Day", high, css("--high"), [7, 4], warmest, "top") },
         { ...lineOf("Night", low, css("--low"), "solid", coldest, "bottom"),
-          markLine: { silent: true, symbol: "none", animation: false, data: [{ yAxis: 0 }], label: { show: false },
-            lineStyle: { color: css("--ink"), width: 2, type: "solid" } },
           markArea: { silent: true, animation: false, data: [[{ yAxis: 0 }, { yAxis: -100 }]], itemStyle: { color: css("--freeze-zone") } } },
       ],
     };

@@ -127,9 +127,23 @@ class WholeJob(unittest.TestCase):
 
     def test_last_winter_is_fetched_only_once(self):
         def archive_calls(fetch):
-            return sum(c.args[0] == job.ARCHIVE_URL for c in fetch.call_args_list)
+            return sum(c.args[0] == job.PAST_URL for c in fetch.call_args_list)
         self.assertEqual(archive_calls(self.run_job("2026-12-30T09:17")), 1)
         self.assertEqual(archive_calls(self.run_job("2026-12-31T09:17")), 0)
+
+    def test_a_new_weather_source_replaces_both_winters(self):
+        with mock.patch.object(job, "MODEL", "old_source"):
+            self.run_job("2026-12-30T09:17", shift=-9.0)
+        fetch = self.run_job("2026-12-30T15:00")
+        for url, params in (c.args for c in fetch.call_args_list):
+            if "temperature_2m" in params["hourly"]:
+                self.assertEqual(params["models"], job.MODEL, url)
+            else:
+                self.assertNotIn("models", params)
+        for name, nights in (("2026-27", 60), ("2025-26", 151)):
+            season = self.load(f"seasons/{name}.json")
+            self.assertEqual((season["source"], len(season["areas"]["town"])), (job.MODEL, nights))
+        self.assertEqual(self.load("seasons/2026-27.json")["areas"]["town"]["2026-11-05"]["low"], -5.0)
 
     def test_failures_leave_the_old_files_untouched(self):
         self.run_job("2026-12-30T09:17")

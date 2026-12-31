@@ -26,12 +26,17 @@ IST = timezone(timedelta(hours=5, minutes=30))
 DATA = Path(__file__).resolve().parent.parent / "data"
 
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
-ARCHIVE_URL = "https://archive-api.open-meteo.com/v1/archive"
+PAST_URL = "https://historical-forecast-api.open-meteo.com/v1/forecast"  # the same source, for past winters
 AIR_URL = "https://air-quality-api.open-meteo.com/v1/air-quality"
 
-HOURLY = "temperature_2m,snowfall,precipitation_probability,weather_code"
-DAILY = ("temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_sum,"
-         "weather_code,sunrise,sunset")
+# The source of every temperature. GEM was the closest of nine sources to the readings at Srinagar
+# airport in November and December 2026, but it missed most snow days there. So snow, rain and sky
+# come from Open-Meteo's default choice. js/live.js does the same. After a change here, the next
+# run fetches both winters again, because nights from two sources cannot be compared.
+MODEL = "gem_seamless"
+
+SKY_HOURLY = "snowfall,precipitation_probability,weather_code"
+SKY_DAILY = "snowfall_sum,weather_code,sunrise,sunset"
 
 BATCH = 20            # places per request
 HISTORY_DAYS = 30     # nights kept in latest.json
@@ -236,8 +241,11 @@ def write_all(files):
         os.replace(temporary, path)
 
 
-def empty_season(name):
-    return {"season": name, "areas": {}}
+def read_season(name):
+    """The saved winter, or an empty one if there is none or it came from another weather source."""
+    empty = {"season": name, "source": MODEL, "areas": {}}
+    saved = read_json(DATA / "seasons" / f"{name}.json", empty)
+    return saved if saved.get("source") == MODEL else empty
 
 
 def past_days_needed(season_data, areas, season, last):
@@ -251,10 +259,22 @@ def past_days_needed(season_data, areas, season, last):
     return min(days, MAX_PAST_DAYS)
 
 
+def fetch_forecast(areas, past):
+    """One answer per area: temperatures from MODEL, snow and sky from the default source."""
+    span = {"past_days": past, "forecast_days": FORECAST_DAYS}
+    temps = fetch_places(FORECAST_URL, areas, {
+        "hourly": "temperature_2m", "daily": "temperature_2m_max", "models": MODEL, **span})
+    skies = fetch_places(FORECAST_URL, areas, {"hourly": SKY_HOURLY, "daily": SKY_DAILY, **span})
+    for area, temp, sky in zip(areas, temps, skies):
+        if any(temp[part]["time"] != sky[part]["time"] for part in ("hourly", "daily")):
+            raise DataError(f"{area['id']}: the two weather sources cover different times")
+    return [{part: {**sky[part], **temp[part]} for part in ("hourly", "daily")} for temp, sky in zip(temps, skies)]
+
+
 def fetch_last_winter(areas, first, last):
     """Lows for a whole past winter, {area id: {date: {"low": x}}}."""
-    answers = fetch_places(ARCHIVE_URL, areas, {
-        "hourly": "temperature_2m", "start_date": first - timedelta(days=1), "end_date": last})
+    answers = fetch_places(PAST_URL, areas, {
+        "hourly": "temperature_2m", "models": MODEL, "start_date": first - timedelta(days=1), "end_date": last})
     result = {}
     for area, raw in zip(areas, answers):
         temps = dict(zip(raw["hourly"]["time"], raw["hourly"]["temperature_2m"]))
@@ -279,10 +299,10 @@ def main(now=None):
     current = previous = None
     if season:
         first, end, name = season
-        current = read_json(DATA / "seasons" / f"{name}.json", empty_season(name))
+        current = read_season(name)
         old_name = season_name(first.year - 1)
         old_first, old_end = date(first.year - 1, 11, 1), date(first.year, 3, 31)
-        previous = read_json(DATA / "seasons" / f"{old_name}.json", empty_season(old_name))
+        previous = read_season(old_name)
         missing = [a for a in areas if a["id"] not in previous["areas"]]
         if missing:
             print(f"Last winter for {len(missing)} areas (only fetched once)", flush=True)
@@ -291,8 +311,7 @@ def main(now=None):
 
     past = past_days_needed(current, areas, season, last)
     print(f"Weather for {len(areas)} areas, {past} days back", flush=True)
-    answers = fetch_places(FORECAST_URL, areas, {
-        "hourly": HOURLY, "daily": DAILY, "past_days": past, "forecast_days": FORECAST_DAYS})
+    answers = fetch_forecast(areas, past)
 
     towns = {}  # the first area listed for a district is its main town
     for area in areas:

@@ -60,6 +60,12 @@ A night belongs to the date it ends on: 6 PM the day before to 9 AM.
 
 `js/vendor/echarts.min.js` holds only the ECharts parts used here. To rebuild it, bundle `init` from `echarts/core` with `LineChart`, `BarChart`, `GridComponent`, `TooltipComponent`, `MarkLineComponent`, `MarkAreaComponent`, `AriaComponent` and `SVGRenderer`, for example with esbuild (`--bundle --minify --format=esm`).
 
+## The weather source
+
+Open-Meteo offers several weather sources. Every temperature on this site comes from GEM (`gem_seamless`). Over 57 nights in November and December 2026 it was the closest of nine to the readings at Srinagar airport: within 3 °C on 91% of nights, against 53% for Open-Meteo's default choice. GEM missed 4 of the 6 snow days at the airport, so snow, rain and sky come from the default choice.
+
+To change it, set `MODEL` in `scripts/update_data.py` and in `js/live.js`, and give `KEY` in `js/live.js` a new name. The next run fetches this winter and last winter again, because nights from two sources cannot be compared.
+
 ## Credits
 
 [Weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Air quality from [CAMS](https://atmosphere.copernicus.eu/) through Open-Meteo. Some locations © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Charts by [Apache ECharts](https://echarts.apache.org/) (Apache License 2.0).
